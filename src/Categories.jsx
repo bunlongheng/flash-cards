@@ -34,7 +34,7 @@ const Categories = () => {
     };
 
     return (
-        <div className="categories-page bg-dark text-light">
+        <div className="categories-page text-light">
             <div
                 className="sliding-text"
                 onClick={toggleSettings}
